@@ -1,0 +1,27 @@
+export const translateTextUseCase = async (prompt: string, lang: string) => {
+  try {
+    const resp = await fetch(`${import.meta.env.VITE_GPT_API}/translate`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ prompt: prompt, lang: lang }),
+    });
+    // if (!resp.ok) throw new Error('No se pudo realizar la traduccion');
+    const data = await resp.json() as {
+      message: string;
+      errors?: string;
+      useScore?: number;
+    };
+    return {
+      ok: true,
+      ...data
+    };
+  } catch (error) {
+    console.error(error);
+    return {
+      ok: false,
+      message: 'No se pudo realizar la traduccion.',
+    };
+  }
+}
