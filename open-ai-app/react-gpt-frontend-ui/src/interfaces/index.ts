@@ -1,1 +1,0 @@
-export * from './menu-items-routes.interface';

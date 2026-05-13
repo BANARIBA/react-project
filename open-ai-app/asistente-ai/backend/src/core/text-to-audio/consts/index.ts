@@ -1,0 +1,15 @@
+export const voices = {
+  alloy: 'alloy',
+  ash: 'ash',
+  ballad: 'ballad',
+  coral: 'coral',
+  echo: 'echo',
+  fable: 'fable',
+  onyx: 'onyx',
+  nova: 'nova',
+  sage: 'sage',
+  shimmer: 'shimmer',
+  verse: 'verse',
+  marina: 'marina',
+  cedar: 'cedar',
+};

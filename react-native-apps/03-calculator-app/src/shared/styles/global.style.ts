@@ -11,6 +11,8 @@ export const globalStyles = StyleSheet.create({
     flex: 1,
     justifyContent: "flex-end",
     paddingBottom: 20,
+    paddingLeft: 30,
+    paddingRight: 30,
   },
   mainResult: {
     color: Colors.textPrimary,
@@ -23,5 +25,27 @@ export const globalStyles = StyleSheet.create({
     fontSize: 40,
     textAlign: "right",
     fontWeight: 300,
+  },
+  row: {
+    flexDirection: "row",
+    justifyContent: "center",
+    marginBottom: 18,
+    paddingHorizontal: 30,
+  },
+  button: {
+    height: 80,
+    width: 80,
+    backgroundColor: Colors.darkGray,
+    borderRadius: 100,
+    justifyContent: "center",
+    marginHorizontal: 10,
+  },
+  buttonText: {
+    textAlign: "center",
+    padding: 10,
+    fontSize: 30,
+    color: Colors.textPrimary,
+    fontWeight: 300,
+    fontFamily: "SpaceMono",
   },
 });

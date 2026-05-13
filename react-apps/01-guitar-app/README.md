@@ -4,4 +4,4 @@
 1. Install dependencies: __npm install__
 2. Run project with: __npm run dev__
 
-Video: Iterando sobre los productos en react
+Video: 70

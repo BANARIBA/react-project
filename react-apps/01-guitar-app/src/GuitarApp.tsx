@@ -6,7 +6,14 @@ import type { GuitarResponse } from "./guitar/types";
 import { db } from "./data/data";
 
 export const GuitarApp = () => {
-  const [data, setData] = useState<GuitarResponse[]>(db);
+  const [data] = useState<GuitarResponse[]>(db);
+  const [cart, setCart] = useState<GuitarResponse[]>([]);
+
+  const addToCart = (item: GuitarResponse) => {
+    setCart((prevState) => [item, ...prevState])
+  }
+
+  console.log(cart);
 
   return (
     <>
@@ -15,7 +22,9 @@ export const GuitarApp = () => {
         <h2 className="text-center">Nuestra Colección</h2>
 
         <div className="row mt-5">
-          <Guitar />
+          {data.map((guitar) => (
+            <Guitar key={guitar.id} guitar={guitar} addToCart={addToCart} />
+          ))}
         </div>
       </main>
 
