@@ -1,2 +1,2 @@
 Seccion 3
-  Rutas y CORS
+  Open AI Configuracion de la cuenta y token
